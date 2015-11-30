@@ -33,6 +33,10 @@
 * `!requestlist` - Display the list of requested songs
 * `!requestsong [title] - [artist]` - Request a song for the host to play
 
+**Check Status of Channel**
+
+* `!uptime` - Display how long the stream has been running
+
 **Miscellaneous**
 
 * `!commands` - Displays a link to this page
