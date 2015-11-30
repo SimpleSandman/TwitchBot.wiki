@@ -39,5 +39,5 @@
 
 **Miscellaneous**
 
-* `!commands` - Displays a link to this page
+* `!commands` - Display a link to this page
 * `!hello` - Display a static greeting
