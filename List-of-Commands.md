@@ -1,4 +1,4 @@
-# Broadcaster
+# Broadcaster Only
 
 **Use with host's Spotify Media Player**
 
