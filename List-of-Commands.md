@@ -20,3 +20,20 @@
 **Miscellaneous**
 
 * `!tweet "[message]"` - Send a basic tweet (no character limit at the moment)
+
+#General
+
+**Check For Time**
+
+* `!utctime` - Display the current time in UTC (Coordinated Universal Time)
+* `!localtime` - Display the current time in the time zone the host is located
+
+**Song Requests**
+
+* `!requestlist` - Display the list of requested songs
+* `!requestsong [title] - [artist]` - Request a song for the host to play
+
+**Miscellaneous**
+
+* `!commands` - Displays a link to this page
+* `!hello` - Display a static greeting
