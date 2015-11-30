@@ -1,11 +1,12 @@
 # Broadcaster Only
 
-**Use with host's Spotify Media Player**
+**Use with host's Spotify media player**
 
 * `!spotifyplay` - Presses play button
 * `!spotifypause` - Presses pause button
 * `!spotifyprev` - Presses back/previous button
 * `!spotifynext` - Presses next/skip button
+* `!spotifyconnect` - Manually connect to the host's local Spotify client
 
 **Configure Song Requets**
 
