@@ -1,6 +1,4 @@
-# List of Commands
-
-### Broadcaster
+# Broadcaster
 
 **Use with host's Spotify Media Player**
 
