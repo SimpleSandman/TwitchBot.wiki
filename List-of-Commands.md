@@ -31,7 +31,7 @@
 **Song Requests**
 
 * `!requestlist` - Display the list of requested songs
-* `!requestsong [title] - [artist]` - Request a song for the host to play
+* `!requestsong [artist] - [title]` - Request a song for the host to play
 
 **Check Status of Channel**
 
