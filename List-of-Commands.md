@@ -14,8 +14,8 @@
 
 **Configure Twitch Channel**
 
-* `!udpatetitle "[title]"` - Change the title of the channel _(please use quotation marks)_
-* `!updategame "[game]"` - Change the game that is currently played _(please use quotation marks)_
+* `!udpatetitle "[title]"` - Change the title of the channel _(use quotation marks)_
+* `!updategame "[game]"` - Change the game that is currently played _(use quotation marks)_
 
 **Miscellaneous**
 
@@ -31,7 +31,7 @@
 **Song Requests**
 
 * `!requestlist` - Display the list of requested songs
-* `!requestsong [artist] - [title]` - Request a song for the host to play
+* `!requestsong [artist] - [song title]` - Request a song for the host to play (use hyphen to separate artist and title)
 
 **Check Status of Channel**
 
