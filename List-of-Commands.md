@@ -42,3 +42,4 @@
 
 * `!commands` - Display a link to this page
 * `!hello` - Display a static greeting
+* `!currentsong` - Display the song that is currently being played from Spotify
