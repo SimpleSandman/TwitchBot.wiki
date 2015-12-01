@@ -29,8 +29,9 @@
 * `!utctime` - Display the current time in UTC (Coordinated Universal Time)
 * `!localtime` - Display the current time in the time zone the host is located
 
-**Song Requests**
+**Song Status and Requests**
 
+* `!currentsong` - Display the song that is currently being played from Spotify
 * `!requestlist` - Display the list of requested songs
 * `!requestsong [artist] - [song title]` - Request a song for the host to play (use hyphen to separate artist and title)
 
@@ -42,4 +43,3 @@
 
 * `!commands` - Display a link to this page
 * `!hello` - Display a static greeting
-* `!currentsong` - Display the song that is currently being played from Spotify
