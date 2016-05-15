@@ -10,17 +10,20 @@
 
 **Configure Song Requets**
 
-* `!songs on` - Host will take requests
-* `!songs off` - Host is not taking requests
+* `!songrequests on` - Host will take requests
+* `!songrequests off` - Host is not taking requests
 
 **Configure Twitch Channel**
 
 * `!udpatetitle "[title]"` - Change the title of the channel _(use quotation marks)_
 * `!updategame "[game]"` - Change the game that is currently played _(use quotation marks)_
+* `!enabledisplaysong` - Enable the bot to display songs from the host's Spotify
+* `!disabledisplaysong` - Disable the bot so it cannot display songs from the host's Spotify
 
 **Miscellaneous**
 
 * `!tweet "[message]"` - Send a basic tweet (no character limit at the moment)
+* `!botsettings` - Displays the settings for this bot
 
 #General
 
