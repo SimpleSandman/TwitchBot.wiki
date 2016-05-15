@@ -17,8 +17,8 @@
 
 * `!udpatetitle "[title]"` - Change the title of the channel _(use quotation marks)_
 * `!updategame "[game]"` - Change the game that is currently played _(use quotation marks)_
-* `!enabledisplaysong` - Enable the bot to display songs from the host's Spotify
-* `!disabledisplaysong` - Disable the bot so it cannot display songs from the host's Spotify
+* `!displaysongs on` - Enable the bot to display songs from the host's Spotify
+* `!displaysongs off` - Disable the bot so it cannot display songs from the host's Spotify
 
 **Miscellaneous**
 
