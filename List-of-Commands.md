@@ -1,5 +1,7 @@
 # Broadcaster Only
 
+_Brackets are used to show what value is needed for a specific action._
+
 **Use with host's Spotify media player**
 
 * `!spotifyplay` - Presses play button
@@ -22,15 +24,24 @@
 
 **Miscellaneous**
 
-* `!tweet "[message]"` - Send a basic tweet (no character limit at the moment)
+* `!tweet "[message]"` - Send a basic tweet _(use quotation marks)_
 * `!botsettings` - Displays the settings for this bot
+* `!discord` - Displays link to Discord server
 
 #General
+
+_Brackets are used to show what value is needed for a specific action._
+
+**Actions**
+
+* `!slap @[username]` - Slaps a user currently watching the channel
+* `!stab @[username]` - Stabs a user currently watching the channel
+* `!throw [item] @[username]` - Throws an item at a user
 
 **Check For Time**
 
 * `!utctime` - Display the current time in UTC (Coordinated Universal Time)
-* `!localtime` - Display the current time in the time zone the host is located
+* `!hosttime` - Display the current time in the time zone the host is located
 
 **Song Status and Requests**
 
