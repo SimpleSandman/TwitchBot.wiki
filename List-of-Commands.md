@@ -25,18 +25,22 @@ _Brackets are used to show what value is needed for a specific action._
 **Miscellaneous**
 
 * `!tweet "[message]"` - Send a basic tweet _(use quotation marks)_
-* `!botsettings` - Displays the settings for this bot
+* `!botsettings` - Displays the settings for this bot from database
 * `!discord` - Displays link to Discord server
 
 #General
 
 _Brackets are used to show what value is needed for a specific action._
 
-**Actions**
+**Interaction with Viewers**
 
 * `!slap @[username]` - Slaps a user currently watching the channel
 * `!stab @[username]` - Stabs a user currently watching the channel
 * `!throw [item] @[username]` - Throws an item at a user
+
+**Request Party Member to Stream**
+
+* `!partyup [party member name]` - Request party member if game and member exists in party up command
 
 **Check For Time**
 
