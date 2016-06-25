@@ -50,7 +50,7 @@ _Brackets are used to show what value is needed for a specific action._
 **Song Status and Requests**
 
 * `!currentsong` - Display the song that is currently being played from Spotify
-* `!requestlist` - Display the list of requested songs
+* `!songrequestlist` - Display the list of requested songs
 * `!requestsong [artist] - [song title]` - Request a song for the host to play (use hyphen to separate artist and title)
 
 **Check Status of Channel**
