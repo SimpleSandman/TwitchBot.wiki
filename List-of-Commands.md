@@ -10,6 +10,11 @@ _Brackets are used to show what value is needed for a specific action._
 * `!spotifynext` - Presses next/skip button
 * `!spotifyconnect` - Manually connect to the host's local Spotify client
 
+**Channel Currency**
+
+* `!deposit [amount] @[username]` - Give user's money
+* `!charge [-amount] @[username]` - Take money away from user
+
 **Configure Song Requets**
 
 * `!songrequests on` - Host will take requests
@@ -37,6 +42,10 @@ _Brackets are used to show what value is needed for a specific action._
 * `!slap @[username]` - Slaps a user currently watching the channel
 * `!stab @[username]` - Stabs a user currently watching the channel
 * `!throw [item] @[username]` - Throws an item at a user
+
+**Channel Currency**
+
+* `!myfunds` - Check user's account balance
 
 **Request Party Member to Stream**
 
