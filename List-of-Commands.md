@@ -10,11 +10,6 @@ _Brackets are used to show what value is needed for a specific action._
 * `!spotifynext` - Presses next/skip button
 * `!spotifyconnect` - Manually connect to the host's local Spotify client
 
-**Channel Currency**
-
-* `!deposit [amount] @[username]` - Give user's money
-* `!charge [-amount] @[username]` - Take money away from user
-
 **Configure Song Requets**
 
 * `!songrequests on` - Host will take requests
@@ -31,6 +26,18 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!tweet "[message]"` - Send a basic tweet _(use quotation marks)_
 * `!botsettings` - Displays the settings for this bot from database
+
+#Moderators
+
+**Channel Currency**
+
+_Brackets are used to show what value is needed for a specific action._
+
+* `!deposit [amount] @[username]` - Give user's money
+* `!charge [-amount] @[username]` - Take money away from user
+
+**Miscellaneous**
+
 * `!discord` - Displays link to Discord server
 
 #General
