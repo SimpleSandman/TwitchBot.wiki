@@ -46,9 +46,10 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Interaction with Viewers**
 
-* `!slap @[username]` - Slaps a user currently watching the channel
-* `!stab @[username]` - Stabs a user currently watching the channel
-* `!throw [item] @[username]` - Throws an item at a user
+* `!slap @[username]` - Slaps a viewer
+* `!stab @[username]` - Stabs a viewer
+* `!shoot @[username]` - Shoots a viewer in a random spot on the body
+* `!throw [item] @[username]` - Throws an item at a viewer. Also tells how effective the item was against the viewer.
 
 **Channel Currency**
 
