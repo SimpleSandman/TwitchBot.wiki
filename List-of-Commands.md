@@ -47,7 +47,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Miscellaneous**
 
-* `!discord` - Displays link to Discord server
+* `!discord` - Displays link to broadcaster's associated Discord server
 
 #General
 
