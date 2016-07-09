@@ -78,7 +78,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Request Party Member to Stream**
 
-* `!partyup [party member name]` - Request party member if game and member exists in party up command
+* `!partyuprequest [party member name]` - Request party member if game and member exists in party up command
 
 **Check For Time**
 
