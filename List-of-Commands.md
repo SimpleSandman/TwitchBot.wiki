@@ -55,7 +55,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Song Request List**
 
-* `!popsonglist` - Removes first song in the queue of requests
+* `!popsongrequestlist` - Removes first song in the queue of requests
 
 **Miscellaneous**
 
