@@ -23,6 +23,12 @@ _Brackets are used to show what value is needed for a specific action._
 * `!displaysongs on` - Enable the bot to display songs from the host's Spotify
 * `!displaysongs off` - Disable the bot so it cannot display songs from the host's Spotify
 
+**Bot Moderators**
+
+* `!addmod @[username]` - Add viewer to moderator list so they can have access to bot moderator commands
+* `!delmod @[username]` - Remove moderator from list so they can't access the bot moderator commands
+* `!listmod` - Lists the moderators for the bot
+
 **Twitter**
 
 * `!enabletweet` - Enable tweets (automatic & manual)
