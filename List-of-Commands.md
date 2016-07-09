@@ -19,12 +19,18 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!udpatetitle "[title]"` - Change the title of the channel _(use quotation marks)_
 * `!updategame "[game]"` - Change the game that is currently played _(use quotation marks)_
+  * Tweets will be published if Twitter settings are configured and enabled
 * `!displaysongs on` - Enable the bot to display songs from the host's Spotify
 * `!displaysongs off` - Disable the bot so it cannot display songs from the host's Spotify
 
+**Twitter**
+
+* `!enabletweet` - Enable tweets (automatic & manual)
+* `!disabletweet` - Disable tweets
+* `!tweet "[message]"` - Send a basic tweet _(use quotation marks)_
+
 **Miscellaneous**
 
-* `!tweet "[message]"` - Send a basic tweet _(use quotation marks)_
 * `!botsettings` - Displays the settings for this bot from database
 
 #Moderators
