@@ -12,8 +12,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Configure Song Requets**
 
-* `!songrequests on` - Host will take requests
-* `!songrequests off` - Host is not taking requests
+* `!srmode on` - Host will take requests
+* `!srmode off` - Host is not taking requests
 
 **Configure Twitch Channel**
 
@@ -55,7 +55,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Song Request List**
 
-* `!popsongrequest` - Removes first song in the queue of requests
+* `!popsr` - Removes first song in the queue of requests
 
 **Party Up Request List**
 
@@ -94,8 +94,8 @@ _Brackets are used to show what value is needed for a specific action._
 **Song Status and Requests**
 
 * `!currentsong` - Display the song that is currently being played from Spotify
-* `!songrequestlist` - Display the list of requested songs
-* `!requestsong [artist] - [song title]` - Request a song for the host to play (use hyphen to separate artist and title)
+* `!srlist` - Display the list of requested songs
+* `!sr [artist] - [song title]` - Request a song for the host to play (use hyphen to separate artist and title)
 
 **Check Status of Channel**
 
