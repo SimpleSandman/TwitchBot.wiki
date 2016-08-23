@@ -61,6 +61,10 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!poppartyuprequest` - Removes first party member in queue of requests
 
+**Delay Message**
+
+* `!setlatency [seconds]` - Set delay for messages based on the latency of the stream
+
 **Miscellaneous**
 
 * `!discord` - Displays link to broadcaster's associated Discord server
