@@ -107,5 +107,5 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Miscellaneous**
 
-* `!commands` - Display a link to this page
+* `!cmds` - Display a link to this page
 * `!hello` - Display a static greeting
