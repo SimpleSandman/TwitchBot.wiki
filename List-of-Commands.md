@@ -103,7 +103,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Check Status of Channel**
 
-* `!uptime` - Display how long the stream has been running
+* `!duration` - Display how long the stream has been running
 
 **Miscellaneous**
 
