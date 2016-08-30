@@ -31,8 +31,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Twitter**
 
-* `!settweet on` - Enable tweets (automatic & manual)
-* `!settweet off` - Disable tweets
+* `!sendtweet on` - Enable tweets (automatic & manual)
+* `!sendtweet off` - Disable tweets
 * `!tweet "[message]"` - Send a basic tweet _(use quotation marks)_
 
 **Miscellaneous**
