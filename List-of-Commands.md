@@ -18,7 +18,7 @@ _Brackets are used to show what value is needed for a specific action._
 **Configure Twitch Channel**
 
 * `!udpatetitle [title]` - Change the title of the channel
-* `!updategame "[game]"` - Change the game that is currently played _(use quotation marks)_
+* `!updategame [game]` - Change the game that is currently played
   * Tweets will be published if Twitter settings are configured and enabled
 * `!displaysongs on` - Enable the bot to display songs from the host's Spotify
 * `!displaysongs off` - Disable the bot so it cannot display songs from the host's Spotify
