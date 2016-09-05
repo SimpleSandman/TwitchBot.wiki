@@ -75,10 +75,10 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Interaction with Viewers**
 
-* `!slap @[username]` - Slaps a viewer
-* `!stab @[username]` - Stabs a viewer
+* `!slap @[username]` - Slaps a viewer. Also tells how effective the attack was against the victim
+* `!stab @[username]` - Stabs a viewer. Also tells how effective the attack was against the victim
 * `!shoot @[username]` - Shoots a viewer in a random spot on the body
-* `!throw [item] @[username]` - Throws an item at a viewer. Also tells how effective the item was against the viewer.
+* `!throw [item] @[username]` - Throws an item at a viewer. Also tells how effective the item was against the victim
 
 **Channel Currency**
 
@@ -97,7 +97,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Song Status and Requests**
 
-* `!currentsong` - Display the song that is currently being played from Spotify
+* `!spotifycurr` - Display the song that is currently being played from Spotify
 * `!srlist` - Display the list of requested songs
 * `!sr [artist] - [song title]` - Request a song for the host to play (use hyphen to separate artist and title)
 
