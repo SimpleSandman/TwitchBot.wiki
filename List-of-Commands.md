@@ -88,7 +88,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!partyuplist` - Check what party members are available (if game is a part of the party up system)
 * `!partyuprequestlist` - Check what other user's have requested
-* `!partyup [party member name]` - Request party member if game and member exists in party up command
+* `!partyup [party member name]` - Request party member if game and character exists in party up command
 
 **Check For Time**
 
