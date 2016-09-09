@@ -61,9 +61,14 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!poppartyuprequest` - Removes first party member in queue of requests
 
-**Delay Message**
+**Delay Message Management**
 
 * `!setlatency [seconds]` - Set delay for messages based on the latency of the stream
+
+**Quoting Yourself**
+
+* `!addquote [quote]` - Add your own quote into this bot so a viewer can see what you said
+  * Nothing offensive (racist, sexist, homophobic, heavy vulgar language, etc.)
 
 **Miscellaneous**
 
@@ -113,3 +118,4 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!cmds` - Display a link to this page
 * `!hello` - Display a static greeting
+* `!quote` - Display a random quote from the broadcaster or a bot moderator
