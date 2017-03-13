@@ -12,8 +12,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Configure Song Requets**
 
-* `!srmode on` - Host will take requests
-* `!srmode off` - Host is not taking requests
+* `!rbsrmode on` - Host will take requests
+* `!rbsrmode off` - Host is not taking requests
 
 **Configure Twitch Channel**
 
@@ -55,7 +55,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Song Request List**
 
-* `!popsr` - Removes first song in the queue of requests
+* `!poprbsr` - Removes first song in the queue of requests
 
 **Party Up Request List**
 
@@ -68,10 +68,6 @@ _Brackets are used to show what value is needed for a specific action._
 **Quote Broadcaster**
 
 * `!addquote [quote]` - Quote the broadcaster so a viewer can see what they said at a later time
-
-**Miscellaneous**
-
-* `!discord` - Displays link to broadcaster's associated Discord server
 
 #General
 
@@ -106,15 +102,16 @@ _Brackets are used to show what value is needed for a specific action._
 **Song Status and Requests**
 
 * `!spotifycurr` - Display the song that is currently being played from Spotify
-* `!srlist` - Display the list of requested songs
-* `!sr [artist] - [song title]` - Request a song for the host to play (use hyphen to separate artist and title)
+* `!rbsrlist` - Display the list of requested Rock Band songs
+* `!rbsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
 
 **Check Status of Channel**
 
-* `!duration` - Display how long the stream has been running
+* `!duration` or `!uptime` - Display how long the stream has been running
 
 **Miscellaneous**
 
 * `!cmds` - Display a link to this page
 * `!hello` - Display a static greeting
+* `!discord` - Displays link to broadcaster's associated Discord server
 * `!quote` - Display a random quote from the broadcaster
