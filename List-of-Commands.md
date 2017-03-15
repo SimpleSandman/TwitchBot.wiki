@@ -39,7 +39,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!botsettings` - Displays the settings for this bot from database
 
-#Moderators
+# Moderators
 
 _Brackets are used to show what value is needed for a specific action._
 
@@ -69,7 +69,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!addquote [quote]` - Quote the broadcaster so a viewer can see what they said at a later time
 
-#General
+# General
 
 _Brackets are used to show what value is needed for a specific action._
 
