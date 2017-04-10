@@ -1,4 +1,4 @@
-# Broadcaster Only
+# Broadcaster Only Commands
 
 _Brackets are used to show what value is needed for a specific action._
 
@@ -10,10 +10,15 @@ _Brackets are used to show what value is needed for a specific action._
 * `!spotifynext` - Presses next/skip button
 * `!spotifyconnect` - Manually connect to the host's local Spotify client
 
-**Configure Song Requets**
+**Configure Manual (Rock Band) Song Requets**
 
 * `!rbsrmode on` - Host will take requests
 * `!rbsrmode off` - Host is not taking requests
+
+**Configure YouTube Song Requets**
+
+* `!ytsrmode on` - Host will take requests
+* `!ytsrmode off` - Host is not taking requests
 
 **Configure Twitch Channel**
 
@@ -39,7 +44,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!botsettings` - Displays the settings for this bot from database
 
-# Moderators
+# Moderators Only Commands
 
 _Brackets are used to show what value is needed for a specific action._
 
@@ -69,7 +74,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!addquote [quote]` - Quote the broadcaster so a viewer can see what they said at a later time
 
-# General
+# General Commands
 
 _Brackets are used to show what value is needed for a specific action._
 
@@ -104,6 +109,7 @@ _Brackets are used to show what value is needed for a specific action._
 * `!spotifycurr` - Display the song that is currently being played from Spotify
 * `!rbsrlist` - Display the list of requested Rock Band songs
 * `!rbsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
+* `!sr [YouTube link or search query]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
 
 **Check Status of Channel**
 
