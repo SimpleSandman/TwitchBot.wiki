@@ -121,3 +121,4 @@ _Brackets are used to show what value is needed for a specific action._
 * `!hello` - Display a static greeting
 * `!discord` - Displays link to broadcaster's associated Discord server
 * `!quote` - Display a random quote from the broadcaster
+* `!8ball [question]` - Ask the Magic 8-ball a question and get your fortune
