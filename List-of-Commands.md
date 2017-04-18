@@ -104,9 +104,8 @@ _Brackets are used to show what value is needed for a specific action._
 * `!utctime` - Display the current time in UTC (Coordinated Universal Time)
 * `!hosttime` - Display the current time in the time zone the host is located
 
-**Song Status and Requests**
+**Song Requests**
 
-* `!spotifycurr` - Display the song that is currently being played from Spotify
 * `!rbsl` - Display the list of requested Rock Band songs
 * `!rbsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
 * `!ytsl` - Display the link to the broadcaster's YouTube song request playlist
@@ -115,6 +114,10 @@ _Brackets are used to show what value is needed for a specific action._
 **Check Status of Channel**
 
 * `!uptime` - Display how long the stream has been running
+
+**Spotify Status**
+
+* `!spotifycurr` - Display the song that is currently being played from Spotify
 
 **Miscellaneous**
 
