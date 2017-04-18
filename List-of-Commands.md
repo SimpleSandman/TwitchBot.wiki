@@ -107,9 +107,10 @@ _Brackets are used to show what value is needed for a specific action._
 **Song Status and Requests**
 
 * `!spotifycurr` - Display the song that is currently being played from Spotify
-* `!rbsrlist` - Display the list of requested Rock Band songs
+* `!rbsl` - Display the list of requested Rock Band songs
 * `!rbsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
-* `!sr [YouTube link or search query]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
+* `!ytsl` - Display the link to the broadcaster's YouTube song request playlist
+* `!ytsr [YouTube link/video title]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
 
 **Check Status of Channel**
 
