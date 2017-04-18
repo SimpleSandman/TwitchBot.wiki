@@ -42,7 +42,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Miscellaneous**
 
-* `!botsettings` - Displays the settings for this bot from database
+* `!botsettings` - Displays the settings for this bot
 
 # Moderators Only Commands
 
