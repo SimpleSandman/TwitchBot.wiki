@@ -20,11 +20,20 @@ _Brackets are used to show what value is needed for a specific action._
 * `!ytsrmode on` - Host will take requests
 * `!ytsrmode off` - Host is not taking requests
 
+**Manage Song Request Blacklist (YouTube Only)**
+
+* `!srbl 1 [artist name]` - Add artist to blacklist. Preventing users from requesting this artist
+* `!srbl 2 "[song title]" <[artist name]>` - Add song to blacklist. Preventing users from requesting this song
+* `!removesrbl 1 [artist name]` - Remove artist from blacklist. Allowing users to request this artist
+* `!removesrbl 2 "[song title]" <[artist name]>` - Remove song from blacklist. Allowing users to request this song
+* `!resetsrbl` - Reset the entire song request blacklist
+* `!showsrbl` - Show the song request blacklist
+
 **Configure Twitch Channel**
 
 * `!udpatetitle [title]` - Change the title of the channel
 * `!updategame [game]` - Change the game that is currently played
-  * Tweets will be published if Twitter settings are configured and enabled
+  * Tweet will be published if Twitter settings are configured and enabled
 * `!displaysongs on` - Enable the bot to display songs from the host's Spotify
 * `!displaysongs off` - Disable the bot so it cannot display songs from the host's Spotify
 
