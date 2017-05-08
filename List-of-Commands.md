@@ -124,6 +124,11 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!uptime` - Display how long the stream has been running
 
+**Leaderboard Stats**
+
+* `!ranktop3` - Display the 3 highest ranking members of the broadcaster's list of followers
+* `![currency name]top3` - Display the 3 richest users from the broadcaster's channel
+
 **Spotify Status**
 
 * `!spotifycurr` - Display the song that is currently being played from Spotify
