@@ -96,7 +96,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Channel Currency**
 
-* `!myfunds` - Check user's account balance
+* `![currency name]` - Check user's account balance
 * `!gamble [money]` - Gamble away money via 100-sided die
   * 0 - 60 (Loss of money)
   * 61 - 98 (Win 2x earnings)
