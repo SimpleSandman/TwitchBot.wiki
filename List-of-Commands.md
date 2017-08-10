@@ -9,6 +9,8 @@ _Brackets are used to show what value is needed for a specific action._
 * `!spotifyprev` - Presses back/previous button
 * `!spotifynext` - Presses next/skip button
 * `!spotifyconnect` - Manually connect to the host's local Spotify client
+* `!displaysongs on` - Enable displaying each song to the channel's chat from the host's Spotify
+* `!displaysongs off` - Disable displaying each song to the channel's chat from the host's Spotify
 
 **Configure Manual (Rock Band) Song Requets**
 
@@ -28,11 +30,6 @@ _Brackets are used to show what value is needed for a specific action._
 * `!removesrbl 2 "[song title]" <[artist name]>` - Remove song from blacklist. Allowing users to request this song
 * `!resetsrbl` - Reset the entire song request blacklist
 * `!showsrbl` - Show the song request blacklist
-
-**Configure Twitch Channel**
-
-* `!displaysongs on` - Enable the bot to display songs from the host's Spotify
-* `!displaysongs off` - Disable the bot so it cannot display songs from the host's Spotify
 
 **Bot Moderators**
 
