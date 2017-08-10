@@ -31,9 +31,6 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Configure Twitch Channel**
 
-* `!udpatetitle [title]` - Change the title of the channel
-* `!updategame [game]` - Change the game that is currently played
-  * Tweet will be published if Twitter settings are configured and enabled
 * `!displaysongs on` - Enable the bot to display songs from the host's Spotify
 * `!displaysongs off` - Disable the bot so it cannot display songs from the host's Spotify
 
@@ -47,7 +44,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!sendtweet on` - Enable tweets (automatic & manual)
 * `!sendtweet off` - Disable tweets
-* `!tweet "[message]"` - Send a basic tweet _(use quotation marks)_
+* `!tweet [message]` - Send a basic tweet
 
 **Miscellaneous**
 
@@ -56,6 +53,12 @@ _Brackets are used to show what value is needed for a specific action._
 # Moderators Only Commands
 
 _Brackets are used to show what value is needed for a specific action._
+
+**Configure Twitch Channel**
+
+* `!udpatetitle [title]` - Change the title of the channel
+* `!updategame [game]` - Change the game that is currently played
+  * Game update tweet will be published if Twitter settings are configured and enabled
 
 **Timeout From Bot Commands**
 
