@@ -2,7 +2,7 @@
 
 _Brackets are used to show what value is needed for a specific action._
 
-**Use with host's Spotify media player**
+**Use With Host's Spotify Media Player**
 
 * `!spotifyplay` - Presses play button
 * `!spotifypause` - Presses pause button
@@ -75,6 +75,11 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!poppartyuprequest` - Removes first party member in queue of requests
 
+**Game Queue To Play With Broadcaster List**
+
+* `!popgotnext` - Removes first user from the queue
+* `!resetgotnext` - Clears entire queue
+
 **Delay Message Management**
 
 * `!setlatency [seconds]` - Set delay for messages based on the latency of the stream
@@ -87,7 +92,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 _Brackets are used to show what value is needed for a specific action._
 
-**Interaction with Viewers**
+**Interaction With Viewers**
 
 * `!slap @[username]` - Slaps a viewer. Also tells how effective the attack was against the victim
 * `!stab @[username]` - Stabs a viewer. Also tells how effective the attack was against the victim
@@ -109,11 +114,16 @@ _Brackets are used to show what value is needed for a specific action._
     * Winner gets X amount of channel currency
     * Loser gets a timeout from the channel chat for 5 minutes
 
-**Request Party Member to Broadcaster**
+**Request Party Member To Broadcaster**
 
 * `!partyuplist` - Check what party members are available (if game is a part of the party up system)
 * `!partyuprequestlist` - Check what other user's have requested
 * `!partyup [party member name]` - Request party member if game and character exists in party up command
+
+**Request To Play With Broadcaster**
+
+* `!listgotnext` - Display the users that want to play with the broadcaster
+* `!gotnextgame` - Request to play with the broadcaster
 
 **Check For Time**
 
@@ -127,7 +137,7 @@ _Brackets are used to show what value is needed for a specific action._
 * `!ytsl` - Display the link to the broadcaster's YouTube song request playlist
 * `!ytsr [YouTube link/video title]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
 
-**Check Status of Channel**
+**Check Status Of Channel**
 
 * `!uptime` - Display how long the stream has been running
 
