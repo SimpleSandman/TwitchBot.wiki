@@ -88,6 +88,11 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!addquote [quote]` - Quote the broadcaster so a viewer can see what they said at a later time
 
+**Multistream Link Management**
+
+* `!addmsl @[username]` - Add a broadcaster to Multistream link (up to 3)
+* `!resetmsl` - Reset the Multistream link so it can be reconfigured
+
 # General Commands
 
 _Brackets are used to show what value is needed for a specific action._
@@ -136,6 +141,10 @@ _Brackets are used to show what value is needed for a specific action._
 * `!rbsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
 * `!ytsl` - Display the link to the broadcaster's YouTube song request playlist
 * `!ytsr [YouTube link/video title]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
+
+**Multistream Link**
+
+* `!msl` - Displays Multistream link to allow users to watch up to four broadcasters at the same time
 
 **Check Status Of Channel**
 
