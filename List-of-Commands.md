@@ -43,6 +43,10 @@ _Brackets are used to show what value is needed for a specific action._
 * `!sendtweet off` - Disable tweets
 * `!tweet [message]` - Send a basic tweet
 
+**Now Broadcasting**
+
+* `!live` - Sends a tweet saying the broadcaster is live and now playing the game set on their channel
+
 **Miscellaneous**
 
 * `!botsettings` - Displays the settings for this bot
