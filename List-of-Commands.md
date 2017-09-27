@@ -115,7 +115,7 @@ _Brackets are used to show what value is needed for a specific action._
 **Gambling**
 
 * `!gamble [money]` - Gamble away channel currency via 100-sided die
-  * 0 - 60 (Loss of money)
+  * 1 - 60 (Loss of money)
   * 61 - 98 (Win 2x earnings)
   * 99 - 100 (Win 3x earnings)
 * `!roulette` - Risk your talking privileges with Russian Roulette
