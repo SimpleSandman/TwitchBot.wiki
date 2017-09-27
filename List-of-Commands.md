@@ -122,6 +122,30 @@ _Brackets are used to show what value is needed for a specific action._
   * Get through 6 attempts to win the game
     * Winner gets X amount of channel currency
     * Loser gets a timeout from the channel chat for 5 minutes
+* `!bankheist [money]` - Join the heist and gamble your channel currency for riches
+  * 2 minute entry period (by default)
+  * 10 minute cooldown period (by default)
+  * Payouts (default values)
+    * Level 1
+      * Number of Participants: < 10
+      * Success Rate: 54%
+      * Payout Multiplier: 1.50
+    * Level 2
+      * Number of Participants: 10-19
+      * Success Rate: 48.8%
+      * Payout Multiplier: 1.70
+    * Level 3
+      * Number of Participants: 20-29
+      * Success Rate: 42.5%
+      * Payout Multiplier: 2.00
+    * Level 4
+      * Number of Participants: 30-39
+      * Success Rate: 38.7%
+      * Payout Multiplier: 2.25
+    * Level 5
+      * Number of Participants: 40-9001
+      * Success Rate: 32.4%
+      * Payout Multiplier: 2.75
 
 **Request Party Member To Broadcaster**
 
