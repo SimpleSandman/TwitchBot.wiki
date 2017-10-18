@@ -97,6 +97,10 @@ _Brackets are used to show what value is needed for a specific action._
 * `!addmsl @[username]` - Add a broadcaster to Multistream link (up to 3)
 * `!resetmsl` - Reset the Multistream link so it can be reconfigured
 
+**Streamer Promotion**
+
+* `!streamer @[username]` - Displays the user's twitch channel and game status
+
 # General Commands
 
 _Brackets are used to show what value is needed for a specific action._
