@@ -125,6 +125,7 @@ _Brackets are used to show what value is needed for a specific action._
 * `!roulette` - Risk your talking privileges with Russian Roulette
   * Get through 6 attempts to win the game
     * Winner gets X amount of channel currency
+      * Moderators and broadcaster get a 5 minute cooldown on a roulette win. Viewers can immediately play again after winning
     * Loser gets a timeout from the channel chat for 5 minutes
 * `!bankheist [money]` - Join the heist and gamble your channel currency for riches
   * 2 minute entry period (by default)
