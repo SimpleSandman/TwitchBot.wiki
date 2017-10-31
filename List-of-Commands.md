@@ -63,7 +63,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Timeout From Bot Commands**
 
-* `!addtimeout [seconds] @[username]` - Put a timeout on a user for a specific amount of time
+* `!timeout [seconds] @[username]` - Put a timeout on a user for a specific amount of time
 * `!deltimeout @[username]` - Remove timeout on a user
 
 **Channel Currency**
