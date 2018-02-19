@@ -17,7 +17,7 @@ _Brackets are used to show what value is needed for a specific action._
 * `!rbsrmode on` - Host will take requests
 * `!rbsrmode off` - Host is not taking requests
 
-**Configure YouTube Song Requets**
+**Configure YouTube Song Requests**
 
 * `!ytsrmode on` - Host will take requests
 * `!ytsrmode off` - Host is not taking requests
@@ -46,6 +46,7 @@ _Brackets are used to show what value is needed for a specific action._
 **Now Broadcasting**
 
 * `!live` - Sends a tweet saying the broadcaster is live and now playing the game set on their channel
+  * Need `!sendtweet on` before using this command
 
 **Miscellaneous**
 
@@ -101,6 +102,10 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!streamer @[username]` - Displays the user's twitch channel and game status
 
+# Subscriber Commands
+
+* `!subsince` - Displays how long the subscriber has subscribed to the broadcaster
+
 # General Commands
 
 _Brackets are used to show what value is needed for a specific action._
@@ -115,6 +120,12 @@ _Brackets are used to show what value is needed for a specific action._
 **Channel Currency**
 
 * `![currency name]` - Check user's account balance
+* `!give [amount] @[username]` - Give your funds to another chatter
+
+**Stream Lurking**
+
+* `!lurk` - Tell the broadcaster the user is going to lurk
+* `!unlurk` - Tell the broadcaster the user has returned from lurking
 
 **Gambling**
 
@@ -173,7 +184,7 @@ _Brackets are used to show what value is needed for a specific action._
 * `!rbsl` - Display the list of requested Rock Band songs
 * `!rbsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
 * `!ytsl` - Display the link to the broadcaster's YouTube song request playlist
-* `!ytsr [YouTube link/video title]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
+* `!sr` OR `!songrequest` OR `!ytsr [YouTube link/video title]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
 
 **Multistream Link**
 
@@ -199,3 +210,5 @@ _Brackets are used to show what value is needed for a specific action._
 * `!discord` - Displays link to broadcaster's associated Discord server
 * `!quote` - Display a random quote from the broadcaster
 * `!8ball [question]` - Ask the Magic 8-ball a question and get your fortune
+* `!community` - Display the broadcaster's community message and link
+* `!sub` - Display the broadcaster's subscription link
