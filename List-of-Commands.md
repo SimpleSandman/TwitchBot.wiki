@@ -104,6 +104,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 # Subscriber Commands
 
+_Brackets are used to show what value is needed for a specific action._
+
 * `!subsince` - Displays how long the subscriber has subscribed to the broadcaster
 
 # General Commands
