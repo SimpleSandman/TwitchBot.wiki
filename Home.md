@@ -6,4 +6,4 @@ If you have any questions about this bot, please do not hesitate to message me o
 * Twitter: https://twitter.com/simple_sandman
 * Instagram: https://www.instagram.com/simple_sandman
 * Twitch: https://www.twitch.tv/simple_sandman
-* YouTube: https://www.youtube.com/c/simplesandman
+* YouTube: https://www.youtube.com/c/simplesandmanofficial
