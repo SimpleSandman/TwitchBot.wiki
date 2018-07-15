@@ -139,7 +139,9 @@ _Brackets are used to show what value is needed for a specific action._
   * Get through 6 attempts to win the game
     * Winner gets X amount of channel currency
       * Moderators and broadcaster get a 5 minute cooldown on a roulette win. Viewers can immediately play again after winning
-    * Loser gets a timeout from the channel chat for 5 minutes
+    * Loser gets a specific penalty depending on their status
+      * Moderators and broadcaster get a 15 minute cooldown
+      * Viewers get timed out for 5 minutes (300 seconds)
 * `!bankheist [money]` - Join the heist and gamble your channel currency for riches
   * 2 minute entry period (by default)
   * 10 minute cooldown period (by default)
