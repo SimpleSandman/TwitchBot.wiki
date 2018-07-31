@@ -108,6 +108,12 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!subsince` - Displays how long the subscriber has subscribed to the broadcaster
 
+# Follower Commands
+
+_Brackets are used to show what value is needed for a specific action._
+
+* `!followersince` or `!followage` - Displays how long the subscriber has subscribed to the broadcaster
+
 # General Commands
 
 _Brackets are used to show what value is needed for a specific action._
