@@ -82,8 +82,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Game Queue To Play With Broadcaster List**
 
-* `!popgotnext` - Removes first user from the queue
-* `!resetgotnext` - Clears entire queue
+* `!popjoin` - Removes first user from the queue
+* `!resetjoin` - Clears entire queue
 
 **Delay Message Management**
 
@@ -175,8 +175,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Request To Play With Broadcaster**
 
-* `!listgotnext` - Display the users that want to play with the broadcaster
-* `!gotnextgame` - Request to play with the broadcaster
+* `!listjoin` - Display the users that want to play with the broadcaster
+* `!joingame` - Request to play with the broadcaster
 
 **Check For Time**
 
@@ -205,7 +205,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Spotify Status**
 
-* `!spotifycurr` - Display the song that is currently being played from Spotify
+* `!spotifysong` - Display the song that is currently being played from Spotify
 
 **Miscellaneous**
 
