@@ -2,6 +2,11 @@
 
 _Brackets are used to show what value is needed for a specific action._
 
+**Basics**
+
+* `!settings` - Displays the settings for this bot
+* `!exit` - Closes this chat bot
+
 **Use With Host's Spotify Media Player**
 
 * `!spotifyplay` - Presses play button
@@ -26,16 +31,10 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!srbl 1 [artist name]` - Add artist to blacklist. Preventing users from requesting this artist
 * `!srbl 2 "[song title]" <[artist name]>` - Add song to blacklist. Preventing users from requesting this song
-* `!removesrbl 1 [artist name]` - Remove artist from blacklist. Allowing users to request this artist
-* `!removesrbl 2 "[song title]" <[artist name]>` - Remove song from blacklist. Allowing users to request this song
+* `!delsrbl 1 [artist name]` - Remove artist from blacklist. Allowing users to request this artist
+* `!delsrbl 2 "[song title]" <[artist name]>` - Remove song from blacklist. Allowing users to request this song
 * `!resetsrbl` - Reset the entire song request blacklist
 * `!showsrbl` - Show the song request blacklist
-
-**Bot Moderators**
-
-* `!addmod @[username]` - Add viewer to moderator list so they can have access to bot moderator commands
-* `!delmod @[username]` - Remove moderator from list so they can't access the bot moderator commands
-* `!listmod` - Lists the moderators for the bot
 
 **Twitter**
 
@@ -47,10 +46,6 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!live` - Sends a tweet saying the broadcaster is live and now playing the game set on their channel
   * Need `!sendtweet on` before using this command
-
-**Miscellaneous**
-
-* `!botsettings` - Displays the settings for this bot
 
 # Moderators Only Commands
 
@@ -64,7 +59,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Timeout From Bot Commands**
 
-* `!timeout [seconds] @[username]` - Put a timeout on a user for a specific amount of time
+* `!addtimeout [seconds] @[username]` - Put a timeout on a user for a specific amount of time
 * `!deltimeout @[username]` - Remove timeout on a user
 
 **Channel Currency**
@@ -148,7 +143,7 @@ _Brackets are used to show what value is needed for a specific action._
     * Loser gets a specific penalty depending on their status
       * Moderators and broadcaster get a 15 minute cooldown
       * Viewers get timed out for 5 minutes (300 seconds)
-* `!bankheist [money]` - Join the heist and gamble your channel currency for riches
+* `!bankheist [money]` OR `!heist [money]` - Join the heist and gamble your channel currency for riches
   * 2 minute entry period (by default)
   * 10 minute cooldown period (by default)
   * Payouts (default values)
@@ -187,7 +182,7 @@ _Brackets are used to show what value is needed for a specific action._
 **Check For Time**
 
 * `!utctime` - Display the current time in UTC (Coordinated Universal Time)
-* `!hosttime` - Display the current time in the time zone the host is located
+* `!hosttime` OR `!mytime` - Display the current time in the time zone the host is located
 
 **Song Requests**
 
@@ -215,10 +210,9 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Miscellaneous**
 
-* `!cmds` - Display a link to this page
+* `!cmds` OR `!commands` - Display a link to this page
 * `!hello` - Display a static greeting
 * `!discord` - Displays link to broadcaster's associated Discord server
 * `!quote` - Display a random quote from the broadcaster
 * `!8ball [question]` - Ask the Magic 8-ball a question and get your fortune
-* `!community` - Display the broadcaster's community message and link
 * `!sub` - Display the broadcaster's subscription link
