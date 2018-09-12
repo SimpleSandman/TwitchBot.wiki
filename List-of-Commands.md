@@ -176,8 +176,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Request To Play With Broadcaster**
 
-* `!listjoin` - Display the users that want to play with the broadcaster
-* `!joingame` - Request to play with the broadcaster
+* `!joinlist` - Display the users that want to play with the broadcaster
+* `!join` - Request to play with the broadcaster
 
 **Check For Time**
 
