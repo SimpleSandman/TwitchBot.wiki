@@ -97,12 +97,6 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!streamer @[username]` - Displays the user's twitch channel and game status
 
-# Subscriber Commands
-
-_Brackets are used to show what value is needed for a specific action._
-
-* `!subsince` or `!subage` - Displays how long the subscriber has subscribed to the broadcaster
-
 # Follower Commands
 
 _Brackets are used to show what value is needed for a specific action._
