@@ -67,6 +67,30 @@ _Brackets are used to show what value is needed for a specific action._
 * `!deposit [amount] @[username]` - Give user's money
 * `!charge [-amount] @[username]` - Take money away from user
 
+**Game Queue To Play With Broadcaster List**
+
+* `!resetjoin` - Clears entire queue
+
+**Delay Message Management**
+
+* `!setlatency [seconds]` - Set delay for messages based on the latency of the stream
+
+# VIP Commands
+
+_Brackets are used to show what value is needed for a specific action._
+
+**Multistream Link Management**
+
+* `!resetmsl` - Reset the Multistream link so it can be reconfigured
+
+**Game Queue To Play With Broadcaster List**
+
+* `!popjoin` - Removes first user from the queue
+
+**Quote Broadcaster**
+
+* `!addquote [quote]` - Quote the broadcaster so a viewer can see what they said at a later time
+
 **Song Request List**
 
 * `!poprbsr` - Removes first song in the queue of requests
@@ -75,27 +99,13 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!poppartyuprequest` - Removes first party member in queue of requests
 
-**Game Queue To Play With Broadcaster List**
+**Streamer Promotion**
 
-* `!popjoin` - Removes first user from the queue
-* `!resetjoin` - Clears entire queue
-
-**Delay Message Management**
-
-* `!setlatency [seconds]` - Set delay for messages based on the latency of the stream
-
-**Quote Broadcaster**
-
-* `!addquote [quote]` - Quote the broadcaster so a viewer can see what they said at a later time
+* `!streamer @[username]` or `!so @[username]` - Displays the user's twitch channel and game status
 
 **Multistream Link Management**
 
 * `!addmsl @[username]` - Add a broadcaster to Multistream link (up to 3)
-* `!resetmsl` - Reset the Multistream link so it can be reconfigured
-
-**Streamer Promotion**
-
-* `!streamer @[username]` - Displays the user's twitch channel and game status
 
 # Follower Commands
 
