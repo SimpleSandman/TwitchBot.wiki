@@ -81,7 +81,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Multistream Link Management**
 
-* `!resetmsl` - Reset the Multistream link so it can be reconfigured
+* `!addmsl @[username]` - Add a broadcaster to Multistream link (up to 3)
 
 **Game Queue To Play With Broadcaster List**
 
@@ -105,7 +105,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Multistream Link Management**
 
-* `!addmsl @[username]` - Add a broadcaster to Multistream link (up to 3)
+* `!resetmsl` - Reset the Multistream link so it can be reconfigured
 
 # Follower Commands
 
