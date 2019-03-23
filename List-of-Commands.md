@@ -49,7 +49,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **In-Game Name Configuration**
 * `!setgameid [in-game name]` OR `!setgameign [in-game name]` - Set the IGN for a specific game/category
-* `!setgenericid [generic name]` OR `!setgenericign [generic name]` - Set the generic IGN used for either if the game-specific IGN isn't set up or the viewer specifically uses `all[ign/fc/gt]`
+* `!setgenericid [generic name]` OR `!setgenericign [generic name]` - Set the generic IGN used for either if the game-specific IGN isn't set up or the viewer specifically uses `!all[ign/fc/gt]`
 * `!deleteign` - Delete IGN set to a specific game (doesn't remove generic IGN)
 
 # Moderators Only Commands
