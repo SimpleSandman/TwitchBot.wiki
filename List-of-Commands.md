@@ -48,8 +48,8 @@ _Brackets are used to show what value is needed for a specific action._
   * Need `!sendtweet on` before using this command
 
 **In-Game Name Configuration**
-* `!setgameid [in-game name]` or `!setgameign [in-game name]` - Set the IGN for a specific game/category
-* `!setgenericid [generic name]` or `!setgenericign [generic name]` - Set the generic IGN used for either if the game-specific IGN isn't set up or the viewer specifically uses `all[ign/fc/gt]`
+* `!setgameid [in-game name]` OR `!setgameign [in-game name]` - Set the IGN for a specific game/category
+* `!setgenericid [generic name]` OR `!setgenericign [generic name]` - Set the generic IGN used for either if the game-specific IGN isn't set up or the viewer specifically uses `all[ign/fc/gt]`
 * `!deleteign` - Delete IGN set to a specific game (doesn't remove generic IGN)
 
 # Moderators Only Commands
@@ -107,13 +107,13 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Streamer Promotion**
 
-* `!streamer @[username]` or `!so @[username]` - Displays the user's twitch channel and game status
+* `!streamer @[username]` OR `!so @[username]` - Displays the user's twitch channel and game status
 
 # Follower Commands
 
 _Brackets are used to show what value is needed for a specific action._
 
-* `!followsince` or `!followage` - Displays how long the follower has followed to the broadcaster
+* `!followsince` OR `!followage` - Displays how long the follower has followed to the broadcaster
 
 # General Commands
 
@@ -200,6 +200,12 @@ _Brackets are used to show what value is needed for a specific action._
 **Multistream Link**
 
 * `!msl` - Displays Multistream link to allow users to watch up to four broadcasters at the same time
+
+**In-Game Name**
+
+* `!ign` OR `!fc` OR `!gt` - Display the broadcaster's IGN for a specific game/category
+  * If this hasn't been set to a particular game/category, then show the generic IGN message
+* `!allign` OR `!allfc` OR `!allgt` - Display the broadcaster's generic IGN message
 
 **Check Status Of Channel**
 
