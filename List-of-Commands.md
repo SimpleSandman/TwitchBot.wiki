@@ -145,7 +145,7 @@ _Brackets are used to show what value is needed for a specific action._
 * `!roulette` - Risk your talking privileges with Russian Roulette
   * Get through 6 attempts to win the game
     * Winner gets X amount of channel currency
-      * Moderators and broadcaster get a 5 minute cooldown on a roulette win. Viewers can immediately play again after winning
+      * Moderators and broadcaster get a 5 minute cooldown on a roulette win
     * Loser gets a specific penalty depending on their status
       * Moderators and broadcaster get a 15 minute cooldown
       * Viewers get timed out for 5 minutes (300 seconds)
