@@ -47,6 +47,11 @@ _Brackets are used to show what value is needed for a specific action._
 * `!live` - Sends a tweet saying the broadcaster is live and now playing the game set on their channel
   * Need `!sendtweet on` before using this command
 
+**In-Game Name Configuration**
+* `!setgameid [in-game name]` or `!setgameign [in-game name]` - Set the IGN for a specific game/category
+* `!setgenericid [generic name]` or `!setgenericign [generic name]` - Set the generic IGN used for either if the game-specific IGN isn't set up or the viewer specifically uses `all[ign/fc/gt]`
+* `!deleteign` - Delete IGN set to a specific game (doesn't remove generic IGN)
+
 # Moderators Only Commands
 
 _Brackets are used to show what value is needed for a specific action._
