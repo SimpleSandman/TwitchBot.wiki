@@ -19,8 +19,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Configure Manual (Rock Band) Song Requets**
 
-* `!rbsrmode on` - Host will take requests
-* `!rbsrmode off` - Host is not taking requests
+* `!rsrmode on` - Host will take requests
+* `!rsrmode off` - Host is not taking requests
 
 **Configure YouTube Song Requests**
 
@@ -52,7 +52,7 @@ _Brackets are used to show what value is needed for a specific action._
 * `!setgenericid [generic name]` OR `!setgenericign [generic name]` - Set the generic IGN for either when the game-specific IGN isn't set up or when the viewer specifically uses `!all[ign/fc/gt]`
 * `!deleteign` - Delete IGN set to a specific game (doesn't remove generic IGN)
 
-# Moderators Only Commands
+# Bot Moderator Only Commands
 
 _Brackets are used to show what value is needed for a specific action._
 
@@ -107,7 +107,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Streamer Promotion**
 
-* `!streamer @[username]` OR `!so @[username]` - Displays the user's twitch channel and game status
+* `!streamer @[username]` OR `!so @[username]` OR `!caster @[username]` - Displays the user's twitch channel and game status
 
 # Follower Commands
 
@@ -192,9 +192,9 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Song Requests**
 
-* `!rbsl` - Display the list of requested Rock Band songs
-* `!rbsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
-* `!ytsl` - Display the link to the broadcaster's YouTube song request playlist
+* `!rsl` - Display the list of requested Rock Band songs
+* `!rsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
+* `!ytsl` OR `!songlist` OR `!playlist` - Display the link to the broadcaster's YouTube song request playlist
 * `!sr` OR `!songrequest` OR `!ytsr [YouTube link/video title]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
 
 **Multistream Link**
