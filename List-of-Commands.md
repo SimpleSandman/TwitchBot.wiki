@@ -198,7 +198,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Multistream Link**
 
-* `!msl` - Displays Multistream link to allow users to watch up to four broadcasters at the same time
+* `!msl` OR `!multi` - Displays Multistream link to allow users to watch up to four broadcasters at the same time
 
 **In-Game Name**
 
