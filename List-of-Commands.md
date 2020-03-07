@@ -60,7 +60,6 @@ _Brackets are used to show what value is needed for a specific action._
 
 * `!udpatetitle [title]` - Change the title of the channel
 * `!updategame [game]` - Change the game that is currently played
-  * Game update tweet will be published if Twitter settings are configured and enabled
 
 **Timeout From Bot Commands**
 
@@ -74,7 +73,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Game Queue To Play With Broadcaster List**
 
-* `!resetjoin` - Clears entire queue
+* `!resetinvite` - Clears entire queue
 
 **Delay Message Management**
 
@@ -91,7 +90,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Game Queue To Play With Broadcaster List**
 
-* `!popjoin` - Removes first user from the queue
+* `!popinvite` - Removes first user from the queue
 
 **Quote Broadcaster**
 
@@ -99,7 +98,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Song Request List**
 
-* `!poprbsr` - Removes first song in the queue of requests
+* `!poprsr` - Removes first song in the queue of requests
 
 **Party Up Request List**
 
@@ -182,8 +181,8 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Request To Play With Broadcaster**
 
-* `!joinlist` - Display the users that want to play with the broadcaster
-* `!join` - Request to play with the broadcaster
+* `!invitelist` - Display the users that want to play with the broadcaster
+* `!invite` - Request to play with the broadcaster
 
 **Check For Time**
 
@@ -192,9 +191,9 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Song Requests**
 
-* `!rsl` - Display the list of requested Rock Band songs
-* `!rsr [artist] - [song title]` - Request a Rock Band song for the host to play (use hyphen to separate artist and title)
-* `!ytsl` OR `!songlist` OR `!playlist` - Display the link to the broadcaster's YouTube song request playlist
+* `!rsrl` - Display the list of manually requested songs
+* `!rsr [artist] - [song title]` - Request a song manually for the host to play (use hyphen to separate artist and title)
+* `!ytsl` OR `!songlist` OR `!playlist` OR `!sl` - Display the link to the broadcaster's YouTube song request playlist
 * `!sr` OR `!songrequest` OR `!ytsr [YouTube link/video title]` - Request a song from YouTube with either searching for the song or pasting the YouTube link
 
 **Multistream Link**
@@ -218,7 +217,7 @@ _Brackets are used to show what value is needed for a specific action._
 
 **Spotify Status**
 
-* `!spotifysong` - Display the song that is currently being played from Spotify
+* `!song` - Display the song that is currently being played from Spotify
 
 **Miscellaneous**
 
